@@ -1,0 +1,97 @@
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  /* border: 1px solid black; */
+
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+        
+}
+
+.left-div {
+  display: flex;
+  align-items: center;
+}
+li:hover{
+    color: blue;
+    cursor: pointer;
+}
+button{
+    background-color: blue;
+    border: 1px solid blue;
+    color: white;
+    height: 25px;
+    border-radius: 5px;
+}
+.hero-image{
+    position: relative;
+    left: 725px;
+    top: 20px; 
+    /* border: 1px solid black; */
+    width: 300px;
+}
+.hero-contant{
+  position: absolute;
+  top: 150px;
+  left: 70px; 
+  font-size: xx-large; 
+}
+.blue-contant{
+  position: absolute;
+  top: 75px;
+  left: 355px; 
+  color: blue;
+}
+p{
+  position: absolute;
+  top: 180px;
+  left: 10px;
+  font-size: x-large;
+}
+.hero-button{
+  position: absolute;
+  top: 280px;
+  left: 10px;
+  border-radius: 0px;
+  height: 35px;
+  width: 90px;
+  font-size:  15px;
+}
+.sub{
+  display: flex;
+  gap: 10px;
+  /* border: 1px solid black; */
+  height: 300px;
+  padding: 0px 0px 0px 450px;
+}
+.blue-word{
+  color: blue;
+  
+}
+.sub-img{
+  position: absolute;
+  bottom: -90px;
+  left: 130px;
+  display: flex;
+  /* border: 1px solid black; */
+  gap: 70px;
+}
+.center-section{
+  text-align: center;
+  position: relative;
+  height: 100px;
+}
+.sub-line{
+  position: relative;
+  text-align: center;
+  top: 2px;
+  width: 1320px;
+}
